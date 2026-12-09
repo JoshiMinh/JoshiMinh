@@ -6,7 +6,8 @@
 **Software engineering • Full-stack products • Applied AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nguyen-binh-minh-jm/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://markbase.site/)
+[![MarkBase](https://img.shields.io/badge/MarkBase-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://markbase.site/)
+[![WatchBase](https://img.shields.io/badge/WatchBase-5A67D8?style=for-the-badge&logo=vercel&logoColor=white)](https://watchbase.app/)
 
 </div>
 
