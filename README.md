@@ -1,40 +1,61 @@
-﻿<div align="center">
+<div align="center">
 
-# 👋 Joshi Minh
+# Joshi Binh Minh
 
-### Vietnamese Computer Engineering Student
-**Tech Enthusiast • AI & Systems • Anime & Movies**
+### AI & Computer Science Student at VKU
+**Software engineering • Full-stack products • Applied AI**
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@JOSHI)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nguyen-binh-minh-jm/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/js_minh)
-
-<p>
-	<img src="https://visitor-badge.laobi.icu/badge?page_id=joshiminh&" alt="visitor badge" />
-	<img src="https://img.shields.io/badge/🎓_University-VKU-yellow" alt="university: vku" />
-	<img src="https://img.shields.io/github/followers/joshiminh?label=Follow&style=social" alt="GitHub followers" />
-	<img src="https://img.shields.io/github/stars/joshiminh?label=Stars&style=social" alt="GitHub stars" />
-</p>
-
----
-
-## 🛠️ Technologies I Use
-
-![Tech stack](https://skillicons.dev/icons?i=python,java,cpp,kotlin,javascript,php,html,css,react,next,git,github,npm,pnpm,vscode)
-
-## 🧩 Familiar Tools
-
-![familiar stack](https://skillicons.dev/icons?i=vercel,firebase,supabase,figma,illustrator,arduino)
-
----
-
-## ☕ Support Me
-
-If you find my projects helpful, you can support me here:
-
-[![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/u16604577)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/joshiminh)
-
-**Thanks for visiting!**
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://markbase.site/)
 
 </div>
+
+## About
+
+I’m an AI and Computer Science undergraduate at Vietnam-Korea University of ICT (VKU), expected to graduate in February 2028. I build full-stack web and mobile products, with a focus on practical features, clear user experiences, and maintainable systems.
+
+During my Software Engineering internship at Academy English Center (June–August 2026), I worked on a replacement website with e-learning and administration features using Next.js and PostgreSQL.
+
+## Featured projects
+
+### [MarkBase](https://markbase.site/)
+A bookmark management product for saving and organizing links with collections, tags, search, sharing, cloud sync, and AI-assisted organization. Includes a browser extension and installable PWA.
+
+**Stack:** Next.js, TypeScript, React, Firebase, Vercel AI SDK, WXT
+
+### [WatchBase](https://watchbase.app/)
+A media discovery and tracking platform for movies, TV, anime, and specials, with web and mobile apps, shared packages, and community catalog contributions.
+
+**Stack:** Next.js, TypeScript, Supabase, PostgreSQL, Expo, React Native
+
+### AI News Content Analysis
+A local-first Vietnamese news analysis pipeline for collection, cleaning, storage, and exploration, with transformer-based clickbait detection and topic discovery.
+
+**Stack:** Python, SQLite, Transformers, BERTopic, UMAP, HDBSCAN, Streamlit
+
+### Lunar Lander Reinforcement Learning
+Implemented and evaluated DQN, Double DQN, Dueling DQN, and D3QN, with training, evaluation, checkpointing, and visualization workflows.
+
+**Stack:** Python, PyTorch, Gymnasium, NumPy, Pygame
+
+## Technologies
+
+- **Languages:** Python, TypeScript, JavaScript, Java
+- **Frontend & mobile:** React, Next.js, React Native, Expo, Tailwind CSS
+- **Backend & data:** Node.js, Express, FastAPI, PostgreSQL, Supabase, Firebase, SQLite
+- **AI & machine learning:** PyTorch, TensorFlow, scikit-learn, Transformers, NLP, reinforcement learning, recommender systems, LLM APIs
+- **Tools:** Git, GitHub, Vercel, Railway, Linux
+
+## Open source
+
+- Improved an open-source Anki add-on through a forked contribution.
+- Added school-related information to JetBrains educational resources.
+- Improved an open-source Python game project.
+
+## Languages
+
+- Vietnamese — Native
+- English — IELTS 7.5
+- Japanese — Beginner (JLPT N5 level)
+
+More project details are in the repositories on my [GitHub profile](https://github.com/JoshiMinh).
